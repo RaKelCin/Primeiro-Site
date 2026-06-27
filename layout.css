@@ -1,0 +1,129 @@
+body {
+    /* Background pattern from Toptal Subtle Patterns */
+    background-attachment: fixed;
+    font-family: 'Inknut Antiqua';
+    font-style: normal;
+    font-weight: 900;
+    font-size: 20px;
+    line-height: 52px;
+    background-image: url("imagens/background 1.jpg");
+}
+
+main#principal {
+    align-items: center;
+    width: 1000px;
+    margin: auto;
+    padding: 0;
+    padding-top: 0;
+    box-shadow: #000 0 3px 3px;
+    border-radius: 5px;
+    background-image: url("imagens/fundo caixa central.jpg");
+}
+
+nav#navegacao ul {
+    margin: 0;
+    text-align: center;
+    width: 1000px;
+    /* Match main and header width */
+    height: 40px;
+    border-radius: 5px;
+    background-image: url("imagens/barra nav 1.jpg");
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+}
+
+nav#navegacao ul li {
+    display: inline-block;
+    /* Change to inline-block for flex alignment */
+}
+
+nav#navegacao ul li a {
+    text-decoration: none;
+    padding: 40px;
+    color: #FFC1C1;
+}
+
+nav#navegacao ul li a:hover {
+    color: rgb(255, 227, 227);
+}
+
+head#topo {
+    margin: 100px;
+    padding: 100px;
+}
+
+audio {
+    display: block;
+    margin: 0 auto;
+    margin-top: 0;
+    /* optional: adds space above */
+}
+
+article#artigo {
+    float: left;
+    width: 1000px;
+    color: #FFC1C1;
+    height: auto;
+    margin-top: -20px;
+    margin-bottom: 5;
+    text-align: center;
+    padding-top: 0;
+}
+
+article#artigo p {
+    font-size: 15px;
+    line-height: 2;
+}
+
+section.links {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+section.links .row {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 32px;
+}
+
+section.links .item {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    text-align: left;
+    width: 400px;
+    /* Increased width for bigger text column */
+    gap: 10px;
+    /* space between image and text */
+}
+
+section.links .item img {
+    margin-left: 70px;
+    /* Shifts images to the right */
+}
+
+section.links .item p {
+    font-size: 40px;
+    /* Increased font size */
+    line-height: 1.4;
+}
+
+section.links img {
+    border-radius: 5px;
+    margin-bottom: 8px;
+}
+
+footer#rodape {
+    text-align: center;
+    clear: both;
+    color: rgb(255, 255, 255, 0.5);
+}
+
+footer#rodape img {
+    opacity: 0.5;
+}
